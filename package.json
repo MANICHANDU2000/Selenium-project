@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.0.14",
+    "axios": "^1.12.2",
+    "canvas": "^3.1.2",
+    "cors": "^2.8.5",
+    "cross-env": "^7.0.3",
+    "express": "^5.1.0",
+    "find-process": "^2.0.0",
+    "open": "^8.4.0",
+    "pdfkit": "^0.17.1",
+    "winston": "^3.17.0"
+  },
+  "name": "playwright_web",
+  "version": "1.0.0",
+  "main": "credentials.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Automate-June21/playwright_web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Automate-June21/playwright_web/issues"
+  },
+  "homepage": "https://github.com/Automate-June21/playwright_web#readme",
+  "description": ""
+}
